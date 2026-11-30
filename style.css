@@ -16,6 +16,7 @@ header{
 }
 
 main {
+    display: flex;
     background-color: aliceblue;
     color: #000;
     max-width: 800px;
@@ -23,6 +24,8 @@ main {
     padding: 16px;
     flex-wrap: 16px;
 }
+
+
 article{
     display: flex;
     margin: 16px;
